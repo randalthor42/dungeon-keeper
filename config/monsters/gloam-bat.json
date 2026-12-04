@@ -1,0 +1,33 @@
+{
+  "id": "gloam-bat",
+  "name": "Gloam Bat",
+  "size": "tiny",
+  "type": "beast",
+  "challenge": "0",
+  "armor": 12,
+  "hp": "1d4",
+  "speed": 30,
+  "abilities": {
+    "str": 2,
+    "dex": 15,
+    "con": 8,
+    "int": 2,
+    "wis": 12,
+    "cha": 4
+  },
+  "attacks": [
+    {
+      "name": "Bite",
+      "bonus": 0,
+      "damage": "1",
+      "type": "piercing"
+    }
+  ],
+  "traits": [
+    "Echo sense: knows where everything within 30 ft is, even in the dark."
+  ],
+  "tags": [
+    "cave",
+    "swarm"
+  ]
+}

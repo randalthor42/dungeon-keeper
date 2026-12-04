@@ -1,0 +1,10 @@
+{
+  "id": "arcanist",
+  "name": "Arcanist",
+  "hitDie": 6,
+  "primary": [
+    "int"
+  ],
+  "role": "controller",
+  "description": "Scholar of patterns who bends fire, frost and space."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "silt-crawler",
+  "name": "Silt Crawler",
+  "size": "small",
+  "type": "monstrosity",
+  "challenge": "1/4",
+  "armor": 14,
+  "hp": "3d6",
+  "speed": 20,
+  "abilities": {
+    "str": 10,
+    "dex": 14,
+    "con": 10,
+    "int": 2,
+    "wis": 10,
+    "cha": 3
+  },
+  "attacks": [
+    {
+      "name": "Pincer",
+      "bonus": 4,
+      "damage": "1d6+2",
+      "type": "piercing"
+    }
+  ],
+  "traits": [
+    "Burrow: hides under mud and sand."
+  ],
+  "tags": [
+    "river",
+    "cave"
+  ]
+}

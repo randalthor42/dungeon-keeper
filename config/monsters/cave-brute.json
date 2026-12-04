@@ -1,0 +1,37 @@
+{
+  "id": "cave-brute",
+  "name": "Cave Brute",
+  "size": "large",
+  "type": "giant",
+  "challenge": "4",
+  "armor": 12,
+  "hp": "8d10+24",
+  "speed": 40,
+  "abilities": {
+    "str": 19,
+    "dex": 8,
+    "con": 16,
+    "int": 6,
+    "wis": 8,
+    "cha": 7
+  },
+  "attacks": [
+    {
+      "name": "Club",
+      "bonus": 6,
+      "damage": "2d8+4",
+      "type": "bludgeoning"
+    },
+    {
+      "name": "Thrown rock",
+      "bonus": 6,
+      "damage": "2d10+4",
+      "type": "bludgeoning"
+    }
+  ],
+  "traits": [],
+  "tags": [
+    "cave",
+    "mountain"
+  ]
+}

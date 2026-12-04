@@ -1,0 +1,39 @@
+{
+  "id": "hollow-crone",
+  "name": "Hollow Crone",
+  "size": "medium",
+  "type": "fey",
+  "challenge": "3",
+  "armor": 14,
+  "hp": "9d8+18",
+  "speed": 30,
+  "abilities": {
+    "str": 14,
+    "dex": 12,
+    "con": 14,
+    "int": 15,
+    "wis": 14,
+    "cha": 16
+  },
+  "attacks": [
+    {
+      "name": "Bark claws",
+      "bonus": 5,
+      "damage": "2d6+2",
+      "type": "slashing"
+    },
+    {
+      "name": "Whisper",
+      "bonus": 5,
+      "damage": "2d8",
+      "type": "psychic"
+    }
+  ],
+  "traits": [
+    "Mask of leaves: can look like any old woman."
+  ],
+  "tags": [
+    "forest",
+    "boss"
+  ]
+}

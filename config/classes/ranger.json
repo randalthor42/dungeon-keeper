@@ -1,0 +1,11 @@
+{
+  "id": "ranger",
+  "name": "Ranger",
+  "hitDie": 10,
+  "primary": [
+    "dex",
+    "wis"
+  ],
+  "role": "striker",
+  "description": "Tracker and archer at home in the wild vales."
+}

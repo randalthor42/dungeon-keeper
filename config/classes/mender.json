@@ -1,0 +1,11 @@
+{
+  "id": "mender",
+  "name": "Mender",
+  "hitDie": 8,
+  "primary": [
+    "wis",
+    "con"
+  ],
+  "role": "support",
+  "description": "Healer and protector drawing on old vows."
+}

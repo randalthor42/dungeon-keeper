@@ -1,0 +1,10 @@
+{
+  "id": "skald",
+  "name": "Skald",
+  "hitDie": 8,
+  "primary": [
+    "cha"
+  ],
+  "role": "support",
+  "description": "Storyteller whose songs steady allies and unnerve foes."
+}

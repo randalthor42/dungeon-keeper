@@ -1,0 +1,33 @@
+{
+  "id": "vale-wolf",
+  "name": "Vale Wolf",
+  "size": "medium",
+  "type": "beast",
+  "challenge": "1/4",
+  "armor": 13,
+  "hp": "2d8+2",
+  "speed": 40,
+  "abilities": {
+    "str": 12,
+    "dex": 15,
+    "con": 12,
+    "int": 3,
+    "wis": 12,
+    "cha": 6
+  },
+  "attacks": [
+    {
+      "name": "Bite",
+      "bonus": 4,
+      "damage": "2d4+2",
+      "type": "piercing"
+    }
+  ],
+  "traits": [
+    "Pack hunter: better at hitting a target next to another wolf."
+  ],
+  "tags": [
+    "vale",
+    "pack"
+  ]
+}
