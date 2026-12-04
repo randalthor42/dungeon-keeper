@@ -1,0 +1,8 @@
+name,class,player,level,xp,notes
+Good One,blade,A,,,
+,warden,B,,,missing name
+Bad Class,paladin,C,,,
+Bad Level,mender,D,two,,
+Mismatch,mender,E,3,10,
+Good One,arcanist,F,,,same name again
+Too,Many,Values,1,0,x,y

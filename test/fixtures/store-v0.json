@@ -1,0 +1,11 @@
+{
+  "campaigns": [
+    { "id": "old-road", "name": "The Old Road", "setting": "", "status": "active", "startedOn": "2025-03-01", "levelTable": "standard", "notes": "", "createdAt": "2025-03-01T18:00:00.000Z" }
+  ],
+  "characters": [
+    { "id": "brin", "campaignId": "old-road", "name": "Brin", "player": "Sam", "class": "warden", "level": 2, "xp": 350, "abilities": { "str": 15, "dex": 12, "con": 14, "int": 8, "wis": 10, "cha": 13 }, "maxHp": 20, "status": "active", "notes": "", "gold": 37, "createdAt": "2025-03-01T18:00:00.000Z" },
+    { "id": "lark", "campaignId": "old-road", "name": "Lark", "player": "Jo", "class": "ranger", "level": 1, "xp": 120, "abilities": { "str": 10, "dex": 15, "con": 12, "int": 12, "wis": 14, "cha": 8 }, "maxHp": 11, "status": "active", "notes": "", "gold": 0, "createdAt": "2025-03-01T18:00:00.000Z" }
+  ],
+  "encounters": [],
+  "sessions": []
+}
