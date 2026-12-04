@@ -1,0 +1,1954 @@
+{
+  "schemaVersion": 2,
+  "meta": {
+    "app": "dungeon-keeper",
+    "createdAt": "2026-11-01T18:00:00.000Z",
+    "updatedAt": "2026-11-01T20:05:00.000Z"
+  },
+  "campaigns": [
+    {
+      "id": "the-ember-vale",
+      "name": "The Ember Vale",
+      "setting": "A river valley under smoking hills, where old wards are failing.",
+      "status": "active",
+      "startedOn": "2026-09-05",
+      "levelTable": "standard",
+      "notes": "",
+      "createdAt": "2026-11-01T18:01:00.000Z"
+    }
+  ],
+  "characters": [
+    {
+      "id": "mira-thorn",
+      "campaignId": "the-ember-vale",
+      "name": "Mira Thorn",
+      "player": "Ana",
+      "className": "warden",
+      "level": 3,
+      "xp": 1852,
+      "abilities": {
+        "str": 15,
+        "dex": 13,
+        "con": 14,
+        "int": 12,
+        "wis": 10,
+        "cha": 8
+      },
+      "maxHp": 28,
+      "status": "active",
+      "notes": "",
+      "createdAt": "2026-11-01T18:03:00.000Z"
+    },
+    {
+      "id": "tobin-reed",
+      "campaignId": "the-ember-vale",
+      "name": "Tobin Reed",
+      "player": "Luca",
+      "className": "blade",
+      "level": 3,
+      "xp": 1931,
+      "abilities": {
+        "str": 14,
+        "dex": 15,
+        "con": 13,
+        "int": 12,
+        "wis": 10,
+        "cha": 8
+      },
+      "maxHp": 21,
+      "status": "active",
+      "notes": "",
+      "createdAt": "2026-11-01T18:05:00.000Z"
+    },
+    {
+      "id": "sefa-lune",
+      "campaignId": "the-ember-vale",
+      "name": "Sefa Lune",
+      "player": "Ioana",
+      "className": "mender",
+      "level": 3,
+      "xp": 1840,
+      "abilities": {
+        "str": 13,
+        "dex": 12,
+        "con": 14,
+        "int": 10,
+        "wis": 15,
+        "cha": 8
+      },
+      "maxHp": 24,
+      "status": "active",
+      "notes": "",
+      "createdAt": "2026-11-01T18:07:00.000Z"
+    },
+    {
+      "id": "corvin-ashby",
+      "campaignId": "the-ember-vale",
+      "name": "Corvin Ashby",
+      "player": "Dan",
+      "className": "arcanist",
+      "level": 3,
+      "xp": 1937,
+      "abilities": {
+        "str": 14,
+        "dex": 13,
+        "con": 12,
+        "int": 15,
+        "wis": 10,
+        "cha": 8
+      },
+      "maxHp": 17,
+      "status": "active",
+      "notes": "",
+      "createdAt": "2026-11-01T18:09:00.000Z"
+    }
+  ],
+  "monsters": [],
+  "encounters": [
+    {
+      "id": "smoke-over-emberford",
+      "campaignId": "the-ember-vale",
+      "name": "Smoke over Emberford",
+      "location": "Emberford road",
+      "monsters": [
+        {
+          "monsterId": "bandit-cutthroat",
+          "count": 2
+        },
+        {
+          "monsterId": "cinder-imp",
+          "count": 3
+        }
+      ],
+      "status": "run",
+      "initiative": {
+        "seed": 4200,
+        "grouped": false,
+        "rolledAt": "2026-11-01T18:15:00.000Z",
+        "order": [
+          {
+            "key": "character:corvin-ashby",
+            "kind": "character",
+            "refId": "corvin-ashby",
+            "label": "Corvin Ashby",
+            "dex": 13,
+            "roll": 19,
+            "bonus": 1,
+            "total": 20,
+            "position": 1
+          },
+          {
+            "key": "monster:cinder-imp:2",
+            "kind": "monster",
+            "refId": "cinder-imp",
+            "label": "Cinder Imp 2",
+            "dex": 14,
+            "group": "cinder-imp",
+            "roll": 17,
+            "bonus": 2,
+            "total": 19,
+            "position": 2
+          },
+          {
+            "key": "character:mira-thorn",
+            "kind": "character",
+            "refId": "mira-thorn",
+            "label": "Mira Thorn",
+            "dex": 13,
+            "roll": 14,
+            "bonus": 1,
+            "total": 15,
+            "position": 3
+          },
+          {
+            "key": "monster:cinder-imp:3",
+            "kind": "monster",
+            "refId": "cinder-imp",
+            "label": "Cinder Imp 3",
+            "dex": 14,
+            "group": "cinder-imp",
+            "roll": 10,
+            "bonus": 2,
+            "total": 12,
+            "position": 4
+          },
+          {
+            "key": "monster:cinder-imp:1",
+            "kind": "monster",
+            "refId": "cinder-imp",
+            "label": "Cinder Imp 1",
+            "dex": 14,
+            "group": "cinder-imp",
+            "roll": 8,
+            "bonus": 2,
+            "total": 10,
+            "position": 5
+          },
+          {
+            "key": "monster:bandit-cutthroat:1",
+            "kind": "monster",
+            "refId": "bandit-cutthroat",
+            "label": "Bandit Cutthroat 1",
+            "dex": 12,
+            "group": "bandit-cutthroat",
+            "roll": 9,
+            "bonus": 1,
+            "total": 10,
+            "position": 6
+          },
+          {
+            "key": "character:tobin-reed",
+            "kind": "character",
+            "refId": "tobin-reed",
+            "label": "Tobin Reed",
+            "dex": 15,
+            "roll": 4,
+            "bonus": 2,
+            "total": 6,
+            "position": 7
+          },
+          {
+            "key": "monster:bandit-cutthroat:2",
+            "kind": "monster",
+            "refId": "bandit-cutthroat",
+            "label": "Bandit Cutthroat 2",
+            "dex": 12,
+            "group": "bandit-cutthroat",
+            "roll": 3,
+            "bonus": 1,
+            "total": 4,
+            "position": 8
+          },
+          {
+            "key": "character:sefa-lune",
+            "kind": "character",
+            "refId": "sefa-lune",
+            "label": "Sefa Lune",
+            "dex": 12,
+            "roll": 2,
+            "bonus": 1,
+            "total": 3,
+            "position": 9
+          }
+        ]
+      },
+      "notes": "",
+      "createdAt": "2026-11-01T18:13:00.000Z"
+    },
+    {
+      "id": "the-wolf-ford",
+      "campaignId": "the-ember-vale",
+      "name": "The wolf ford",
+      "location": "Grey Ford",
+      "monsters": [
+        {
+          "monsterId": "vale-wolf",
+          "count": 3
+        }
+      ],
+      "status": "run",
+      "initiative": {
+        "seed": 4210,
+        "grouped": false,
+        "rolledAt": "2026-11-01T18:28:00.000Z",
+        "order": [
+          {
+            "key": "monster:vale-wolf:1",
+            "kind": "monster",
+            "refId": "vale-wolf",
+            "label": "Vale Wolf 1",
+            "dex": 15,
+            "group": "vale-wolf",
+            "roll": 20,
+            "bonus": 2,
+            "total": 22,
+            "position": 1
+          },
+          {
+            "key": "character:mira-thorn",
+            "kind": "character",
+            "refId": "mira-thorn",
+            "label": "Mira Thorn",
+            "dex": 13,
+            "roll": 17,
+            "bonus": 1,
+            "total": 18,
+            "position": 2
+          },
+          {
+            "key": "monster:vale-wolf:3",
+            "kind": "monster",
+            "refId": "vale-wolf",
+            "label": "Vale Wolf 3",
+            "dex": 15,
+            "group": "vale-wolf",
+            "roll": 14,
+            "bonus": 2,
+            "total": 16,
+            "position": 3
+          },
+          {
+            "key": "character:tobin-reed",
+            "kind": "character",
+            "refId": "tobin-reed",
+            "label": "Tobin Reed",
+            "dex": 15,
+            "roll": 10,
+            "bonus": 2,
+            "total": 12,
+            "position": 4
+          },
+          {
+            "key": "monster:vale-wolf:2",
+            "kind": "monster",
+            "refId": "vale-wolf",
+            "label": "Vale Wolf 2",
+            "dex": 15,
+            "group": "vale-wolf",
+            "roll": 9,
+            "bonus": 2,
+            "total": 11,
+            "position": 5
+          },
+          {
+            "key": "character:corvin-ashby",
+            "kind": "character",
+            "refId": "corvin-ashby",
+            "label": "Corvin Ashby",
+            "dex": 13,
+            "roll": 4,
+            "bonus": 1,
+            "total": 5,
+            "position": 6
+          },
+          {
+            "key": "character:sefa-lune",
+            "kind": "character",
+            "refId": "sefa-lune",
+            "label": "Sefa Lune",
+            "dex": 12,
+            "roll": 1,
+            "bonus": 1,
+            "total": 2,
+            "position": 7
+          }
+        ]
+      },
+      "notes": "",
+      "createdAt": "2026-11-01T18:26:00.000Z"
+    },
+    {
+      "id": "the-wolf-ford-second-fight",
+      "campaignId": "the-ember-vale",
+      "name": "The wolf ford (second fight)",
+      "location": "Grey Ford",
+      "monsters": [
+        {
+          "monsterId": "gloam-bat",
+          "count": 1
+        }
+      ],
+      "status": "run",
+      "initiative": {
+        "seed": 4211,
+        "grouped": false,
+        "rolledAt": "2026-11-01T18:32:00.000Z",
+        "order": [
+          {
+            "key": "character:sefa-lune",
+            "kind": "character",
+            "refId": "sefa-lune",
+            "label": "Sefa Lune",
+            "dex": 12,
+            "roll": 15,
+            "bonus": 1,
+            "total": 16,
+            "position": 1
+          },
+          {
+            "key": "character:corvin-ashby",
+            "kind": "character",
+            "refId": "corvin-ashby",
+            "label": "Corvin Ashby",
+            "dex": 13,
+            "roll": 12,
+            "bonus": 1,
+            "total": 13,
+            "position": 2
+          },
+          {
+            "key": "character:mira-thorn",
+            "kind": "character",
+            "refId": "mira-thorn",
+            "label": "Mira Thorn",
+            "dex": 13,
+            "roll": 12,
+            "bonus": 1,
+            "total": 13,
+            "position": 3
+          },
+          {
+            "key": "monster:gloam-bat:1",
+            "kind": "monster",
+            "refId": "gloam-bat",
+            "label": "Gloam Bat",
+            "dex": 15,
+            "group": "gloam-bat",
+            "roll": 6,
+            "bonus": 2,
+            "total": 8,
+            "position": 4
+          },
+          {
+            "key": "character:tobin-reed",
+            "kind": "character",
+            "refId": "tobin-reed",
+            "label": "Tobin Reed",
+            "dex": 15,
+            "roll": 4,
+            "bonus": 2,
+            "total": 6,
+            "position": 5
+          }
+        ]
+      },
+      "notes": "",
+      "createdAt": "2026-11-01T18:30:00.000Z"
+    },
+    {
+      "id": "lights-in-the-marsh",
+      "campaignId": "the-ember-vale",
+      "name": "Lights in the marsh",
+      "location": "Sallow Marsh",
+      "monsters": [
+        {
+          "monsterId": "lantern-wisp",
+          "count": 1
+        }
+      ],
+      "status": "run",
+      "initiative": {
+        "seed": 4220,
+        "grouped": false,
+        "rolledAt": "2026-11-01T18:46:00.000Z",
+        "order": [
+          {
+            "key": "character:sefa-lune",
+            "kind": "character",
+            "refId": "sefa-lune",
+            "label": "Sefa Lune",
+            "dex": 12,
+            "roll": 20,
+            "bonus": 1,
+            "total": 21,
+            "position": 1
+          },
+          {
+            "key": "character:mira-thorn",
+            "kind": "character",
+            "refId": "mira-thorn",
+            "label": "Mira Thorn",
+            "dex": 13,
+            "roll": 19,
+            "bonus": 1,
+            "total": 20,
+            "position": 2
+          },
+          {
+            "key": "monster:lantern-wisp:1",
+            "kind": "monster",
+            "refId": "lantern-wisp",
+            "label": "Lantern Wisp",
+            "dex": 20,
+            "group": "lantern-wisp",
+            "roll": 10,
+            "bonus": 5,
+            "total": 15,
+            "position": 3
+          },
+          {
+            "key": "character:tobin-reed",
+            "kind": "character",
+            "refId": "tobin-reed",
+            "label": "Tobin Reed",
+            "dex": 15,
+            "roll": 13,
+            "bonus": 2,
+            "total": 15,
+            "position": 4
+          },
+          {
+            "key": "character:corvin-ashby",
+            "kind": "character",
+            "refId": "corvin-ashby",
+            "label": "Corvin Ashby",
+            "dex": 13,
+            "roll": 2,
+            "bonus": 1,
+            "total": 3,
+            "position": 5
+          }
+        ]
+      },
+      "notes": "",
+      "createdAt": "2026-11-01T18:44:00.000Z"
+    },
+    {
+      "id": "the-drowned-chapel",
+      "campaignId": "the-ember-vale",
+      "name": "The drowned chapel",
+      "location": "Sallow Marsh chapel",
+      "monsters": [
+        {
+          "monsterId": "mire-ghoul",
+          "count": 3
+        }
+      ],
+      "status": "run",
+      "initiative": {
+        "seed": 4230,
+        "grouped": false,
+        "rolledAt": "2026-11-01T18:57:00.000Z",
+        "order": [
+          {
+            "key": "character:sefa-lune",
+            "kind": "character",
+            "refId": "sefa-lune",
+            "label": "Sefa Lune",
+            "dex": 12,
+            "roll": 14,
+            "bonus": 1,
+            "total": 15,
+            "position": 1
+          },
+          {
+            "key": "character:tobin-reed",
+            "kind": "character",
+            "refId": "tobin-reed",
+            "label": "Tobin Reed",
+            "dex": 15,
+            "roll": 12,
+            "bonus": 2,
+            "total": 14,
+            "position": 2
+          },
+          {
+            "key": "character:corvin-ashby",
+            "kind": "character",
+            "refId": "corvin-ashby",
+            "label": "Corvin Ashby",
+            "dex": 13,
+            "roll": 12,
+            "bonus": 1,
+            "total": 13,
+            "position": 3
+          },
+          {
+            "key": "monster:mire-ghoul:2",
+            "kind": "monster",
+            "refId": "mire-ghoul",
+            "label": "Mire Ghoul 2",
+            "dex": 15,
+            "group": "mire-ghoul",
+            "roll": 9,
+            "bonus": 2,
+            "total": 11,
+            "position": 4
+          },
+          {
+            "key": "monster:mire-ghoul:1",
+            "kind": "monster",
+            "refId": "mire-ghoul",
+            "label": "Mire Ghoul 1",
+            "dex": 15,
+            "group": "mire-ghoul",
+            "roll": 8,
+            "bonus": 2,
+            "total": 10,
+            "position": 5
+          },
+          {
+            "key": "monster:mire-ghoul:3",
+            "kind": "monster",
+            "refId": "mire-ghoul",
+            "label": "Mire Ghoul 3",
+            "dex": 15,
+            "group": "mire-ghoul",
+            "roll": 8,
+            "bonus": 2,
+            "total": 10,
+            "position": 6
+          },
+          {
+            "key": "character:mira-thorn",
+            "kind": "character",
+            "refId": "mira-thorn",
+            "label": "Mira Thorn",
+            "dex": 13,
+            "roll": 4,
+            "bonus": 1,
+            "total": 5,
+            "position": 7
+          }
+        ]
+      },
+      "notes": "",
+      "createdAt": "2026-11-01T18:55:00.000Z"
+    },
+    {
+      "id": "ash-on-the-wind",
+      "campaignId": "the-ember-vale",
+      "name": "Ash on the wind",
+      "location": "Cinder Hills",
+      "monsters": [
+        {
+          "monsterId": "ash-hound",
+          "count": 3
+        },
+        {
+          "monsterId": "cinder-imp",
+          "count": 1
+        }
+      ],
+      "status": "run",
+      "initiative": {
+        "seed": 4240,
+        "grouped": false,
+        "rolledAt": "2026-11-01T19:08:00.000Z",
+        "order": [
+          {
+            "key": "monster:cinder-imp:1",
+            "kind": "monster",
+            "refId": "cinder-imp",
+            "label": "Cinder Imp",
+            "dex": 14,
+            "group": "cinder-imp",
+            "roll": 18,
+            "bonus": 2,
+            "total": 20,
+            "position": 1
+          },
+          {
+            "key": "character:sefa-lune",
+            "kind": "character",
+            "refId": "sefa-lune",
+            "label": "Sefa Lune",
+            "dex": 12,
+            "roll": 17,
+            "bonus": 1,
+            "total": 18,
+            "position": 2
+          },
+          {
+            "key": "character:corvin-ashby",
+            "kind": "character",
+            "refId": "corvin-ashby",
+            "label": "Corvin Ashby",
+            "dex": 13,
+            "roll": 16,
+            "bonus": 1,
+            "total": 17,
+            "position": 3
+          },
+          {
+            "key": "monster:ash-hound:3",
+            "kind": "monster",
+            "refId": "ash-hound",
+            "label": "Ash Hound 3",
+            "dex": 14,
+            "group": "ash-hound",
+            "roll": 14,
+            "bonus": 2,
+            "total": 16,
+            "position": 4
+          },
+          {
+            "key": "monster:ash-hound:1",
+            "kind": "monster",
+            "refId": "ash-hound",
+            "label": "Ash Hound 1",
+            "dex": 14,
+            "group": "ash-hound",
+            "roll": 13,
+            "bonus": 2,
+            "total": 15,
+            "position": 5
+          },
+          {
+            "key": "character:mira-thorn",
+            "kind": "character",
+            "refId": "mira-thorn",
+            "label": "Mira Thorn",
+            "dex": 13,
+            "roll": 14,
+            "bonus": 1,
+            "total": 15,
+            "position": 6
+          },
+          {
+            "key": "character:tobin-reed",
+            "kind": "character",
+            "refId": "tobin-reed",
+            "label": "Tobin Reed",
+            "dex": 15,
+            "roll": 2,
+            "bonus": 2,
+            "total": 4,
+            "position": 7
+          },
+          {
+            "key": "monster:ash-hound:2",
+            "kind": "monster",
+            "refId": "ash-hound",
+            "label": "Ash Hound 2",
+            "dex": 14,
+            "group": "ash-hound",
+            "roll": 2,
+            "bonus": 2,
+            "total": 4,
+            "position": 8
+          }
+        ]
+      },
+      "notes": "",
+      "createdAt": "2026-11-01T19:06:00.000Z"
+    },
+    {
+      "id": "the-old-guard",
+      "campaignId": "the-ember-vale",
+      "name": "The old guard",
+      "location": "Ruined keep",
+      "monsters": [
+        {
+          "monsterId": "rust-knight",
+          "count": 2
+        }
+      ],
+      "status": "run",
+      "initiative": {
+        "seed": 4250,
+        "grouped": false,
+        "rolledAt": "2026-11-01T19:21:00.000Z",
+        "order": [
+          {
+            "key": "character:tobin-reed",
+            "kind": "character",
+            "refId": "tobin-reed",
+            "label": "Tobin Reed",
+            "dex": 15,
+            "roll": 20,
+            "bonus": 2,
+            "total": 22,
+            "position": 1
+          },
+          {
+            "key": "character:mira-thorn",
+            "kind": "character",
+            "refId": "mira-thorn",
+            "label": "Mira Thorn",
+            "dex": 13,
+            "roll": 19,
+            "bonus": 1,
+            "total": 20,
+            "position": 2
+          },
+          {
+            "key": "monster:rust-knight:2",
+            "kind": "monster",
+            "refId": "rust-knight",
+            "label": "Rust Knight 2",
+            "dex": 9,
+            "group": "rust-knight",
+            "roll": 14,
+            "bonus": -1,
+            "total": 13,
+            "position": 3
+          },
+          {
+            "key": "monster:rust-knight:1",
+            "kind": "monster",
+            "refId": "rust-knight",
+            "label": "Rust Knight 1",
+            "dex": 9,
+            "group": "rust-knight",
+            "roll": 6,
+            "bonus": -1,
+            "total": 5,
+            "position": 4
+          },
+          {
+            "key": "character:sefa-lune",
+            "kind": "character",
+            "refId": "sefa-lune",
+            "label": "Sefa Lune",
+            "dex": 12,
+            "roll": 3,
+            "bonus": 1,
+            "total": 4,
+            "position": 5
+          },
+          {
+            "key": "character:corvin-ashby",
+            "kind": "character",
+            "refId": "corvin-ashby",
+            "label": "Corvin Ashby",
+            "dex": 13,
+            "roll": 1,
+            "bonus": 1,
+            "total": 2,
+            "position": 6
+          }
+        ]
+      },
+      "notes": "",
+      "createdAt": "2026-11-01T19:19:00.000Z"
+    },
+    {
+      "id": "thornback-hunt",
+      "campaignId": "the-ember-vale",
+      "name": "Thornback hunt",
+      "location": "Blackroot wood",
+      "monsters": [
+        {
+          "monsterId": "thornback-boar",
+          "count": 4
+        },
+        {
+          "monsterId": "vale-wolf",
+          "count": 1
+        }
+      ],
+      "status": "run",
+      "initiative": {
+        "seed": 4260,
+        "grouped": false,
+        "rolledAt": "2026-11-01T19:32:00.000Z",
+        "order": [
+          {
+            "key": "character:sefa-lune",
+            "kind": "character",
+            "refId": "sefa-lune",
+            "label": "Sefa Lune",
+            "dex": 12,
+            "roll": 20,
+            "bonus": 1,
+            "total": 21,
+            "position": 1
+          },
+          {
+            "key": "character:tobin-reed",
+            "kind": "character",
+            "refId": "tobin-reed",
+            "label": "Tobin Reed",
+            "dex": 15,
+            "roll": 18,
+            "bonus": 2,
+            "total": 20,
+            "position": 2
+          },
+          {
+            "key": "monster:thornback-boar:1",
+            "kind": "monster",
+            "refId": "thornback-boar",
+            "label": "Thornback Boar 1",
+            "dex": 10,
+            "group": "thornback-boar",
+            "roll": 19,
+            "bonus": 0,
+            "total": 19,
+            "position": 3
+          },
+          {
+            "key": "monster:thornback-boar:3",
+            "kind": "monster",
+            "refId": "thornback-boar",
+            "label": "Thornback Boar 3",
+            "dex": 10,
+            "group": "thornback-boar",
+            "roll": 14,
+            "bonus": 0,
+            "total": 14,
+            "position": 4
+          },
+          {
+            "key": "monster:vale-wolf:1",
+            "kind": "monster",
+            "refId": "vale-wolf",
+            "label": "Vale Wolf",
+            "dex": 15,
+            "group": "vale-wolf",
+            "roll": 8,
+            "bonus": 2,
+            "total": 10,
+            "position": 5
+          },
+          {
+            "key": "character:mira-thorn",
+            "kind": "character",
+            "refId": "mira-thorn",
+            "label": "Mira Thorn",
+            "dex": 13,
+            "roll": 8,
+            "bonus": 1,
+            "total": 9,
+            "position": 6
+          },
+          {
+            "key": "monster:thornback-boar:4",
+            "kind": "monster",
+            "refId": "thornback-boar",
+            "label": "Thornback Boar 4",
+            "dex": 10,
+            "group": "thornback-boar",
+            "roll": 9,
+            "bonus": 0,
+            "total": 9,
+            "position": 7
+          },
+          {
+            "key": "monster:thornback-boar:2",
+            "kind": "monster",
+            "refId": "thornback-boar",
+            "label": "Thornback Boar 2",
+            "dex": 10,
+            "group": "thornback-boar",
+            "roll": 6,
+            "bonus": 0,
+            "total": 6,
+            "position": 8
+          },
+          {
+            "key": "character:corvin-ashby",
+            "kind": "character",
+            "refId": "corvin-ashby",
+            "label": "Corvin Ashby",
+            "dex": 13,
+            "roll": 3,
+            "bonus": 1,
+            "total": 4,
+            "position": 9
+          }
+        ]
+      },
+      "notes": "",
+      "createdAt": "2026-11-01T19:30:00.000Z"
+    },
+    {
+      "id": "thornback-hunt-second-fight",
+      "campaignId": "the-ember-vale",
+      "name": "Thornback hunt (second fight)",
+      "location": "Blackroot wood",
+      "monsters": [
+        {
+          "monsterId": "vale-wolf",
+          "count": 2
+        }
+      ],
+      "status": "run",
+      "initiative": {
+        "seed": 4261,
+        "grouped": false,
+        "rolledAt": "2026-11-01T19:36:00.000Z",
+        "order": [
+          {
+            "key": "character:mira-thorn",
+            "kind": "character",
+            "refId": "mira-thorn",
+            "label": "Mira Thorn",
+            "dex": 13,
+            "roll": 20,
+            "bonus": 1,
+            "total": 21,
+            "position": 1
+          },
+          {
+            "key": "character:tobin-reed",
+            "kind": "character",
+            "refId": "tobin-reed",
+            "label": "Tobin Reed",
+            "dex": 15,
+            "roll": 13,
+            "bonus": 2,
+            "total": 15,
+            "position": 2
+          },
+          {
+            "key": "character:sefa-lune",
+            "kind": "character",
+            "refId": "sefa-lune",
+            "label": "Sefa Lune",
+            "dex": 12,
+            "roll": 14,
+            "bonus": 1,
+            "total": 15,
+            "position": 3
+          },
+          {
+            "key": "character:corvin-ashby",
+            "kind": "character",
+            "refId": "corvin-ashby",
+            "label": "Corvin Ashby",
+            "dex": 13,
+            "roll": 12,
+            "bonus": 1,
+            "total": 13,
+            "position": 4
+          },
+          {
+            "key": "monster:vale-wolf:2",
+            "kind": "monster",
+            "refId": "vale-wolf",
+            "label": "Vale Wolf 2",
+            "dex": 15,
+            "group": "vale-wolf",
+            "roll": 8,
+            "bonus": 2,
+            "total": 10,
+            "position": 5
+          },
+          {
+            "key": "monster:vale-wolf:1",
+            "kind": "monster",
+            "refId": "vale-wolf",
+            "label": "Vale Wolf 1",
+            "dex": 15,
+            "group": "vale-wolf",
+            "roll": 1,
+            "bonus": 2,
+            "total": 3,
+            "position": 6
+          }
+        ]
+      },
+      "notes": "",
+      "createdAt": "2026-11-01T19:34:00.000Z"
+    },
+    {
+      "id": "the-crone-in-the-roots",
+      "campaignId": "the-ember-vale",
+      "name": "The crone in the roots",
+      "location": "Blackroot hollow",
+      "monsters": [
+        {
+          "monsterId": "hollow-crone",
+          "count": 1
+        },
+        {
+          "monsterId": "thornback-boar",
+          "count": 3
+        }
+      ],
+      "status": "run",
+      "initiative": {
+        "seed": 4270,
+        "grouped": false,
+        "rolledAt": "2026-11-01T19:50:00.000Z",
+        "order": [
+          {
+            "key": "monster:thornback-boar:1",
+            "kind": "monster",
+            "refId": "thornback-boar",
+            "label": "Thornback Boar 1",
+            "dex": 10,
+            "group": "thornback-boar",
+            "roll": 20,
+            "bonus": 0,
+            "total": 20,
+            "position": 1
+          },
+          {
+            "key": "character:corvin-ashby",
+            "kind": "character",
+            "refId": "corvin-ashby",
+            "label": "Corvin Ashby",
+            "dex": 13,
+            "roll": 17,
+            "bonus": 1,
+            "total": 18,
+            "position": 2
+          },
+          {
+            "key": "character:mira-thorn",
+            "kind": "character",
+            "refId": "mira-thorn",
+            "label": "Mira Thorn",
+            "dex": 13,
+            "roll": 17,
+            "bonus": 1,
+            "total": 18,
+            "position": 3
+          },
+          {
+            "key": "character:tobin-reed",
+            "kind": "character",
+            "refId": "tobin-reed",
+            "label": "Tobin Reed",
+            "dex": 15,
+            "roll": 13,
+            "bonus": 2,
+            "total": 15,
+            "position": 4
+          },
+          {
+            "key": "monster:thornback-boar:2",
+            "kind": "monster",
+            "refId": "thornback-boar",
+            "label": "Thornback Boar 2",
+            "dex": 10,
+            "group": "thornback-boar",
+            "roll": 14,
+            "bonus": 0,
+            "total": 14,
+            "position": 5
+          },
+          {
+            "key": "character:sefa-lune",
+            "kind": "character",
+            "refId": "sefa-lune",
+            "label": "Sefa Lune",
+            "dex": 12,
+            "roll": 12,
+            "bonus": 1,
+            "total": 13,
+            "position": 6
+          },
+          {
+            "key": "monster:hollow-crone:1",
+            "kind": "monster",
+            "refId": "hollow-crone",
+            "label": "Hollow Crone",
+            "dex": 12,
+            "group": "hollow-crone",
+            "roll": 4,
+            "bonus": 1,
+            "total": 5,
+            "position": 7
+          },
+          {
+            "key": "monster:thornback-boar:3",
+            "kind": "monster",
+            "refId": "thornback-boar",
+            "label": "Thornback Boar 3",
+            "dex": 10,
+            "group": "thornback-boar",
+            "roll": 4,
+            "bonus": 0,
+            "total": 4,
+            "position": 8
+          }
+        ]
+      },
+      "notes": "",
+      "createdAt": "2026-11-01T19:48:00.000Z"
+    },
+    {
+      "id": "the-crone-in-the-roots-second-fight",
+      "campaignId": "the-ember-vale",
+      "name": "The crone in the roots (second fight)",
+      "location": "Blackroot hollow",
+      "monsters": [
+        {
+          "monsterId": "thornback-boar",
+          "count": 2
+        }
+      ],
+      "status": "run",
+      "initiative": {
+        "seed": 4271,
+        "grouped": false,
+        "rolledAt": "2026-11-01T19:54:00.000Z",
+        "order": [
+          {
+            "key": "character:corvin-ashby",
+            "kind": "character",
+            "refId": "corvin-ashby",
+            "label": "Corvin Ashby",
+            "dex": 13,
+            "roll": 20,
+            "bonus": 1,
+            "total": 21,
+            "position": 1
+          },
+          {
+            "key": "character:mira-thorn",
+            "kind": "character",
+            "refId": "mira-thorn",
+            "label": "Mira Thorn",
+            "dex": 13,
+            "roll": 16,
+            "bonus": 1,
+            "total": 17,
+            "position": 2
+          },
+          {
+            "key": "monster:thornback-boar:2",
+            "kind": "monster",
+            "refId": "thornback-boar",
+            "label": "Thornback Boar 2",
+            "dex": 10,
+            "group": "thornback-boar",
+            "roll": 13,
+            "bonus": 0,
+            "total": 13,
+            "position": 3
+          },
+          {
+            "key": "character:tobin-reed",
+            "kind": "character",
+            "refId": "tobin-reed",
+            "label": "Tobin Reed",
+            "dex": 15,
+            "roll": 4,
+            "bonus": 2,
+            "total": 6,
+            "position": 4
+          },
+          {
+            "key": "monster:thornback-boar:1",
+            "kind": "monster",
+            "refId": "thornback-boar",
+            "label": "Thornback Boar 1",
+            "dex": 10,
+            "group": "thornback-boar",
+            "roll": 5,
+            "bonus": 0,
+            "total": 5,
+            "position": 5
+          },
+          {
+            "key": "character:sefa-lune",
+            "kind": "character",
+            "refId": "sefa-lune",
+            "label": "Sefa Lune",
+            "dex": 12,
+            "roll": 2,
+            "bonus": 1,
+            "total": 3,
+            "position": 6
+          }
+        ]
+      },
+      "notes": "",
+      "createdAt": "2026-11-01T19:52:00.000Z"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "the-ember-vale-s01",
+      "campaignId": "the-ember-vale",
+      "number": 1,
+      "date": "2026-09-05",
+      "title": "Smoke over Emberford",
+      "attendees": [
+        "mira-thorn",
+        "tobin-reed",
+        "corvin-ashby"
+      ],
+      "encounterIds": [
+        "smoke-over-emberford"
+      ],
+      "xpAwards": [
+        {
+          "characterId": "corvin-ashby",
+          "xp": 42,
+          "reason": "encounter: Smoke over Emberford"
+        },
+        {
+          "characterId": "mira-thorn",
+          "xp": 42,
+          "reason": "encounter: Smoke over Emberford"
+        },
+        {
+          "characterId": "tobin-reed",
+          "xp": 41,
+          "reason": "encounter: Smoke over Emberford"
+        },
+        {
+          "characterId": "mira-thorn",
+          "xp": 50,
+          "reason": "story goal"
+        },
+        {
+          "characterId": "tobin-reed",
+          "xp": 50,
+          "reason": "story goal"
+        },
+        {
+          "characterId": "corvin-ashby",
+          "xp": 50,
+          "reason": "story goal"
+        }
+      ],
+      "levelUps": [],
+      "notes": "Sefa Lune was away.",
+      "closed": true
+    },
+    {
+      "id": "the-ember-vale-s02",
+      "campaignId": "the-ember-vale",
+      "number": 2,
+      "date": "2026-09-12",
+      "title": "The wolf ford",
+      "attendees": [
+        "mira-thorn",
+        "tobin-reed",
+        "sefa-lune",
+        "corvin-ashby"
+      ],
+      "encounterIds": [
+        "the-wolf-ford",
+        "the-wolf-ford-second-fight"
+      ],
+      "xpAwards": [
+        {
+          "characterId": "corvin-ashby",
+          "xp": 38,
+          "reason": "encounter: The wolf ford"
+        },
+        {
+          "characterId": "mira-thorn",
+          "xp": 38,
+          "reason": "encounter: The wolf ford"
+        },
+        {
+          "characterId": "sefa-lune",
+          "xp": 37,
+          "reason": "encounter: The wolf ford"
+        },
+        {
+          "characterId": "tobin-reed",
+          "xp": 37,
+          "reason": "encounter: The wolf ford"
+        },
+        {
+          "characterId": "corvin-ashby",
+          "xp": 3,
+          "reason": "encounter: The wolf ford (second fight)"
+        },
+        {
+          "characterId": "mira-thorn",
+          "xp": 3,
+          "reason": "encounter: The wolf ford (second fight)"
+        },
+        {
+          "characterId": "sefa-lune",
+          "xp": 2,
+          "reason": "encounter: The wolf ford (second fight)"
+        },
+        {
+          "characterId": "tobin-reed",
+          "xp": 2,
+          "reason": "encounter: The wolf ford (second fight)"
+        },
+        {
+          "characterId": "mira-thorn",
+          "xp": 50,
+          "reason": "story goal"
+        },
+        {
+          "characterId": "tobin-reed",
+          "xp": 50,
+          "reason": "story goal"
+        },
+        {
+          "characterId": "sefa-lune",
+          "xp": 50,
+          "reason": "story goal"
+        },
+        {
+          "characterId": "corvin-ashby",
+          "xp": 50,
+          "reason": "story goal"
+        }
+      ],
+      "levelUps": [],
+      "notes": "",
+      "closed": true
+    },
+    {
+      "id": "the-ember-vale-s03",
+      "campaignId": "the-ember-vale",
+      "number": 3,
+      "date": "2026-09-19",
+      "title": "Lights in the marsh",
+      "attendees": [
+        "tobin-reed",
+        "sefa-lune",
+        "corvin-ashby"
+      ],
+      "encounterIds": [
+        "lights-in-the-marsh"
+      ],
+      "xpAwards": [
+        {
+          "characterId": "corvin-ashby",
+          "xp": 34,
+          "reason": "encounter: Lights in the marsh"
+        },
+        {
+          "characterId": "sefa-lune",
+          "xp": 33,
+          "reason": "encounter: Lights in the marsh"
+        },
+        {
+          "characterId": "tobin-reed",
+          "xp": 33,
+          "reason": "encounter: Lights in the marsh"
+        },
+        {
+          "characterId": "tobin-reed",
+          "xp": 50,
+          "reason": "story goal"
+        },
+        {
+          "characterId": "sefa-lune",
+          "xp": 50,
+          "reason": "story goal"
+        },
+        {
+          "characterId": "corvin-ashby",
+          "xp": 50,
+          "reason": "story goal"
+        }
+      ],
+      "levelUps": [],
+      "notes": "Mira Thorn was away.",
+      "closed": true
+    },
+    {
+      "id": "the-ember-vale-s04",
+      "campaignId": "the-ember-vale",
+      "number": 4,
+      "date": "2026-09-26",
+      "title": "The drowned chapel",
+      "attendees": [
+        "mira-thorn",
+        "tobin-reed",
+        "sefa-lune",
+        "corvin-ashby"
+      ],
+      "encounterIds": [
+        "the-drowned-chapel"
+      ],
+      "xpAwards": [
+        {
+          "characterId": "corvin-ashby",
+          "xp": 150,
+          "reason": "encounter: The drowned chapel"
+        },
+        {
+          "characterId": "mira-thorn",
+          "xp": 150,
+          "reason": "encounter: The drowned chapel"
+        },
+        {
+          "characterId": "sefa-lune",
+          "xp": 150,
+          "reason": "encounter: The drowned chapel"
+        },
+        {
+          "characterId": "tobin-reed",
+          "xp": 150,
+          "reason": "encounter: The drowned chapel"
+        },
+        {
+          "characterId": "mira-thorn",
+          "xp": 50,
+          "reason": "story goal"
+        },
+        {
+          "characterId": "tobin-reed",
+          "xp": 50,
+          "reason": "story goal"
+        },
+        {
+          "characterId": "sefa-lune",
+          "xp": 50,
+          "reason": "story goal"
+        },
+        {
+          "characterId": "corvin-ashby",
+          "xp": 50,
+          "reason": "story goal"
+        }
+      ],
+      "levelUps": [
+        {
+          "characterId": "corvin-ashby",
+          "from": 1,
+          "to": 2
+        },
+        {
+          "characterId": "mira-thorn",
+          "from": 1,
+          "to": 2
+        },
+        {
+          "characterId": "sefa-lune",
+          "from": 1,
+          "to": 2
+        },
+        {
+          "characterId": "tobin-reed",
+          "from": 1,
+          "to": 2
+        }
+      ],
+      "notes": "",
+      "closed": true
+    },
+    {
+      "id": "the-ember-vale-s05",
+      "campaignId": "the-ember-vale",
+      "number": 5,
+      "date": "2026-10-03",
+      "title": "Ash on the wind",
+      "attendees": [
+        "mira-thorn",
+        "tobin-reed",
+        "sefa-lune",
+        "corvin-ashby"
+      ],
+      "encounterIds": [
+        "ash-on-the-wind"
+      ],
+      "xpAwards": [
+        {
+          "characterId": "corvin-ashby",
+          "xp": 82,
+          "reason": "encounter: Ash on the wind"
+        },
+        {
+          "characterId": "mira-thorn",
+          "xp": 81,
+          "reason": "encounter: Ash on the wind"
+        },
+        {
+          "characterId": "sefa-lune",
+          "xp": 81,
+          "reason": "encounter: Ash on the wind"
+        },
+        {
+          "characterId": "tobin-reed",
+          "xp": 81,
+          "reason": "encounter: Ash on the wind"
+        },
+        {
+          "characterId": "mira-thorn",
+          "xp": 100,
+          "reason": "story goal"
+        },
+        {
+          "characterId": "tobin-reed",
+          "xp": 100,
+          "reason": "story goal"
+        },
+        {
+          "characterId": "sefa-lune",
+          "xp": 100,
+          "reason": "story goal"
+        },
+        {
+          "characterId": "corvin-ashby",
+          "xp": 100,
+          "reason": "story goal"
+        }
+      ],
+      "levelUps": [],
+      "notes": "",
+      "closed": true
+    },
+    {
+      "id": "the-ember-vale-s06",
+      "campaignId": "the-ember-vale",
+      "number": 6,
+      "date": "2026-10-10",
+      "title": "The old guard",
+      "attendees": [
+        "mira-thorn",
+        "tobin-reed",
+        "sefa-lune",
+        "corvin-ashby"
+      ],
+      "encounterIds": [
+        "the-old-guard"
+      ],
+      "xpAwards": [
+        {
+          "characterId": "corvin-ashby",
+          "xp": 225,
+          "reason": "encounter: The old guard"
+        },
+        {
+          "characterId": "mira-thorn",
+          "xp": 225,
+          "reason": "encounter: The old guard"
+        },
+        {
+          "characterId": "sefa-lune",
+          "xp": 225,
+          "reason": "encounter: The old guard"
+        },
+        {
+          "characterId": "tobin-reed",
+          "xp": 225,
+          "reason": "encounter: The old guard"
+        },
+        {
+          "characterId": "mira-thorn",
+          "xp": 100,
+          "reason": "story goal"
+        },
+        {
+          "characterId": "tobin-reed",
+          "xp": 100,
+          "reason": "story goal"
+        },
+        {
+          "characterId": "sefa-lune",
+          "xp": 100,
+          "reason": "story goal"
+        },
+        {
+          "characterId": "corvin-ashby",
+          "xp": 100,
+          "reason": "story goal"
+        }
+      ],
+      "levelUps": [
+        {
+          "characterId": "corvin-ashby",
+          "from": 2,
+          "to": 3
+        },
+        {
+          "characterId": "tobin-reed",
+          "from": 2,
+          "to": 3
+        }
+      ],
+      "notes": "",
+      "closed": true
+    },
+    {
+      "id": "the-ember-vale-s07",
+      "campaignId": "the-ember-vale",
+      "number": 7,
+      "date": "2026-10-17",
+      "title": "Thornback hunt",
+      "attendees": [
+        "mira-thorn",
+        "tobin-reed",
+        "sefa-lune",
+        "corvin-ashby"
+      ],
+      "encounterIds": [
+        "thornback-hunt",
+        "thornback-hunt-second-fight"
+      ],
+      "xpAwards": [
+        {
+          "characterId": "corvin-ashby",
+          "xp": 213,
+          "reason": "encounter: Thornback hunt"
+        },
+        {
+          "characterId": "mira-thorn",
+          "xp": 213,
+          "reason": "encounter: Thornback hunt"
+        },
+        {
+          "characterId": "sefa-lune",
+          "xp": 212,
+          "reason": "encounter: Thornback hunt"
+        },
+        {
+          "characterId": "tobin-reed",
+          "xp": 212,
+          "reason": "encounter: Thornback hunt"
+        },
+        {
+          "characterId": "corvin-ashby",
+          "xp": 25,
+          "reason": "encounter: Thornback hunt (second fight)"
+        },
+        {
+          "characterId": "mira-thorn",
+          "xp": 25,
+          "reason": "encounter: Thornback hunt (second fight)"
+        },
+        {
+          "characterId": "sefa-lune",
+          "xp": 25,
+          "reason": "encounter: Thornback hunt (second fight)"
+        },
+        {
+          "characterId": "tobin-reed",
+          "xp": 25,
+          "reason": "encounter: Thornback hunt (second fight)"
+        },
+        {
+          "characterId": "mira-thorn",
+          "xp": 150,
+          "reason": "story goal"
+        },
+        {
+          "characterId": "tobin-reed",
+          "xp": 150,
+          "reason": "story goal"
+        },
+        {
+          "characterId": "sefa-lune",
+          "xp": 150,
+          "reason": "story goal"
+        },
+        {
+          "characterId": "corvin-ashby",
+          "xp": 150,
+          "reason": "story goal"
+        }
+      ],
+      "levelUps": [
+        {
+          "characterId": "mira-thorn",
+          "from": 2,
+          "to": 3
+        },
+        {
+          "characterId": "sefa-lune",
+          "from": 2,
+          "to": 3
+        }
+      ],
+      "notes": "",
+      "closed": true
+    },
+    {
+      "id": "the-ember-vale-s08",
+      "campaignId": "the-ember-vale",
+      "number": 8,
+      "date": "2026-10-24",
+      "title": "The crone in the roots",
+      "attendees": [
+        "mira-thorn",
+        "tobin-reed",
+        "sefa-lune",
+        "corvin-ashby"
+      ],
+      "encounterIds": [
+        "the-crone-in-the-roots",
+        "the-crone-in-the-roots-second-fight"
+      ],
+      "xpAwards": [
+        {
+          "characterId": "corvin-ashby",
+          "xp": 325,
+          "reason": "encounter: The crone in the roots"
+        },
+        {
+          "characterId": "mira-thorn",
+          "xp": 325,
+          "reason": "encounter: The crone in the roots"
+        },
+        {
+          "characterId": "sefa-lune",
+          "xp": 325,
+          "reason": "encounter: The crone in the roots"
+        },
+        {
+          "characterId": "tobin-reed",
+          "xp": 325,
+          "reason": "encounter: The crone in the roots"
+        },
+        {
+          "characterId": "corvin-ashby",
+          "xp": 100,
+          "reason": "encounter: The crone in the roots (second fight)"
+        },
+        {
+          "characterId": "mira-thorn",
+          "xp": 100,
+          "reason": "encounter: The crone in the roots (second fight)"
+        },
+        {
+          "characterId": "sefa-lune",
+          "xp": 100,
+          "reason": "encounter: The crone in the roots (second fight)"
+        },
+        {
+          "characterId": "tobin-reed",
+          "xp": 100,
+          "reason": "encounter: The crone in the roots (second fight)"
+        },
+        {
+          "characterId": "mira-thorn",
+          "xp": 150,
+          "reason": "story goal"
+        },
+        {
+          "characterId": "tobin-reed",
+          "xp": 150,
+          "reason": "story goal"
+        },
+        {
+          "characterId": "sefa-lune",
+          "xp": 150,
+          "reason": "story goal"
+        },
+        {
+          "characterId": "corvin-ashby",
+          "xp": 150,
+          "reason": "story goal"
+        }
+      ],
+      "levelUps": [],
+      "notes": "",
+      "closed": true
+    }
+  ],
+  "items": [
+    {
+      "id": "scroll-of-warding",
+      "campaignId": "the-ember-vale",
+      "name": "Scroll of warding",
+      "kind": "scroll",
+      "value": 75,
+      "weight": 0,
+      "quantity": 1,
+      "holder": null,
+      "notes": "",
+      "createdAt": "2026-11-01T18:22:00.000Z"
+    },
+    {
+      "id": "climbing-kit",
+      "campaignId": "the-ember-vale",
+      "name": "Climbing kit",
+      "kind": "tool",
+      "value": 25,
+      "weight": 12,
+      "quantity": 1,
+      "holder": null,
+      "notes": "",
+      "createdAt": "2026-11-01T18:40:00.000Z"
+    },
+    {
+      "id": "scroll-of-warding-2",
+      "campaignId": "the-ember-vale",
+      "name": "Scroll of warding",
+      "kind": "scroll",
+      "value": 75,
+      "weight": 0,
+      "quantity": 1,
+      "holder": null,
+      "notes": "",
+      "createdAt": "2026-11-01T19:15:00.000Z"
+    },
+    {
+      "id": "chain-shirt",
+      "campaignId": "the-ember-vale",
+      "name": "Chain shirt",
+      "kind": "armor",
+      "value": 50,
+      "weight": 20,
+      "quantity": 1,
+      "holder": null,
+      "notes": "",
+      "createdAt": "2026-11-01T19:44:00.000Z"
+    },
+    {
+      "id": "map-of-the-marsh",
+      "campaignId": "the-ember-vale",
+      "name": "Map of the marsh",
+      "kind": "quest",
+      "value": 0,
+      "weight": 0,
+      "quantity": 1,
+      "holder": "tobin-reed",
+      "notes": "",
+      "createdAt": "2026-11-01T20:02:00.000Z"
+    }
+  ],
+  "ledger": [
+    {
+      "id": "g0001",
+      "campaignId": "the-ember-vale",
+      "characterId": null,
+      "amount": 100,
+      "reason": "starting purse from the reeve",
+      "sessionId": null,
+      "at": "2026-11-01T18:11:00.000Z"
+    },
+    {
+      "id": "g0002",
+      "campaignId": "the-ember-vale",
+      "characterId": null,
+      "amount": 20,
+      "reason": "loot: Smoke over Emberford",
+      "sessionId": "the-ember-vale-s01",
+      "at": "2026-11-01T18:20:00.000Z"
+    },
+    {
+      "id": "g0003",
+      "campaignId": "the-ember-vale",
+      "characterId": null,
+      "amount": 18,
+      "reason": "loot: The wolf ford",
+      "sessionId": "the-ember-vale-s02",
+      "at": "2026-11-01T18:38:00.000Z"
+    },
+    {
+      "id": "g0004",
+      "campaignId": "the-ember-vale",
+      "characterId": null,
+      "amount": 24,
+      "reason": "loot: Lights in the marsh",
+      "sessionId": "the-ember-vale-s03",
+      "at": "2026-11-01T18:51:00.000Z"
+    },
+    {
+      "id": "g0005",
+      "campaignId": "the-ember-vale",
+      "characterId": null,
+      "amount": 19,
+      "reason": "loot: The drowned chapel",
+      "sessionId": "the-ember-vale-s04",
+      "at": "2026-11-01T19:02:00.000Z"
+    },
+    {
+      "id": "g0006",
+      "campaignId": "the-ember-vale",
+      "characterId": null,
+      "amount": 35,
+      "reason": "loot: Ash on the wind",
+      "sessionId": "the-ember-vale-s05",
+      "at": "2026-11-01T19:13:00.000Z"
+    },
+    {
+      "id": "g0007",
+      "campaignId": "the-ember-vale",
+      "characterId": null,
+      "amount": 44,
+      "reason": "loot: The old guard",
+      "sessionId": "the-ember-vale-s06",
+      "at": "2026-11-01T19:26:00.000Z"
+    },
+    {
+      "id": "g0008",
+      "campaignId": "the-ember-vale",
+      "characterId": null,
+      "amount": 52,
+      "reason": "loot: Thornback hunt",
+      "sessionId": "the-ember-vale-s07",
+      "at": "2026-11-01T19:42:00.000Z"
+    },
+    {
+      "id": "g0009",
+      "campaignId": "the-ember-vale",
+      "characterId": null,
+      "amount": 55,
+      "reason": "loot: The crone in the roots",
+      "sessionId": "the-ember-vale-s08",
+      "at": "2026-11-01T20:00:00.000Z"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+id,name,class,player,level,xp,str,dex,con,int,wis,cha,hp,notes
+corvin-ashby,Corvin Ashby,arcanist,Dan,3,1937,14,13,12,15,10,8,17,
+mira-thorn,Mira Thorn,warden,Ana,3,1852,15,13,14,12,10,8,28,
+sefa-lune,Sefa Lune,mender,Ioana,3,1840,13,12,14,10,15,8,24,
+tobin-reed,Tobin Reed,blade,Luca,3,1931,14,15,13,12,10,8,21,
