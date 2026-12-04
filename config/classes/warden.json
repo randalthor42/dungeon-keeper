@@ -1,0 +1,11 @@
+{
+  "id": "warden",
+  "name": "Warden",
+  "hitDie": 10,
+  "primary": [
+    "str",
+    "con"
+  ],
+  "role": "defender",
+  "description": "Armoured guardian who holds the line and protects allies."
+}

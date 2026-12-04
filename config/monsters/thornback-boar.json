@@ -1,0 +1,33 @@
+{
+  "id": "thornback-boar",
+  "name": "Thornback Boar",
+  "size": "large",
+  "type": "beast",
+  "challenge": "1",
+  "armor": 11,
+  "hp": "5d10+10",
+  "speed": 40,
+  "abilities": {
+    "str": 17,
+    "dex": 10,
+    "con": 15,
+    "int": 2,
+    "wis": 9,
+    "cha": 5
+  },
+  "attacks": [
+    {
+      "name": "Tusk",
+      "bonus": 5,
+      "damage": "2d6+3",
+      "type": "slashing"
+    }
+  ],
+  "traits": [
+    "Charge: deals extra damage after moving 20 ft straight."
+  ],
+  "tags": [
+    "forest",
+    "vale"
+  ]
+}

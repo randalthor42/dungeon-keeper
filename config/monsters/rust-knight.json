@@ -1,0 +1,33 @@
+{
+  "id": "rust-knight",
+  "name": "Rust Knight",
+  "size": "medium",
+  "type": "construct",
+  "challenge": "2",
+  "armor": 17,
+  "hp": "6d8+12",
+  "speed": 25,
+  "abilities": {
+    "str": 16,
+    "dex": 9,
+    "con": 14,
+    "int": 3,
+    "wis": 10,
+    "cha": 1
+  },
+  "attacks": [
+    {
+      "name": "Pitted sword",
+      "bonus": 5,
+      "damage": "1d10+3",
+      "type": "slashing"
+    }
+  ],
+  "traits": [
+    "Old orders: follows the last command it was given, forever."
+  ],
+  "tags": [
+    "dungeon",
+    "ruin"
+  ]
+}

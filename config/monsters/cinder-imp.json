@@ -1,0 +1,33 @@
+{
+  "id": "cinder-imp",
+  "name": "Cinder Imp",
+  "size": "tiny",
+  "type": "fiend",
+  "challenge": "1/8",
+  "armor": 12,
+  "hp": "2d4",
+  "speed": 20,
+  "abilities": {
+    "str": 6,
+    "dex": 14,
+    "con": 10,
+    "int": 8,
+    "wis": 10,
+    "cha": 11
+  },
+  "attacks": [
+    {
+      "name": "Ember flick",
+      "bonus": 4,
+      "damage": "1d4+2",
+      "type": "fire"
+    }
+  ],
+  "traits": [
+    "Flicker: becomes hard to see in smoke."
+  ],
+  "tags": [
+    "fire",
+    "vale"
+  ]
+}

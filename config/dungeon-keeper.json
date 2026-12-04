@@ -1,0 +1,10 @@
+{
+  "store": "runtime/campaign.json",
+  "port": 3200,
+  "host": "127.0.0.1",
+  "classesDir": "config/classes",
+  "levelsDir": "config/levels",
+  "monstersDir": "config/monsters",
+  "defaultLevelTable": "standard",
+  "partyLevelCap": 10
+}

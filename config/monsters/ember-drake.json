@@ -1,0 +1,40 @@
+{
+  "id": "ember-drake",
+  "name": "Ember Drake",
+  "size": "large",
+  "type": "monstrosity",
+  "challenge": "6",
+  "armor": 16,
+  "hp": "12d10+36",
+  "speed": 40,
+  "abilities": {
+    "str": 19,
+    "dex": 12,
+    "con": 17,
+    "int": 8,
+    "wis": 12,
+    "cha": 12
+  },
+  "attacks": [
+    {
+      "name": "Bite",
+      "bonus": 7,
+      "damage": "2d10+4",
+      "type": "piercing"
+    },
+    {
+      "name": "Fire breath",
+      "bonus": 6,
+      "damage": "6d6",
+      "type": "fire"
+    }
+  ],
+  "traits": [
+    "Molten scales: touching it burns."
+  ],
+  "tags": [
+    "vale",
+    "fire",
+    "boss"
+  ]
+}

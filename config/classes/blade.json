@@ -1,0 +1,10 @@
+{
+  "id": "blade",
+  "name": "Blade",
+  "hitDie": 8,
+  "primary": [
+    "dex"
+  ],
+  "role": "striker",
+  "description": "Quick fighter who strikes hard from unexpected angles."
+}

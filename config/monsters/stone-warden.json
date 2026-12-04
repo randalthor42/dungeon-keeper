@@ -1,0 +1,33 @@
+{
+  "id": "stone-warden",
+  "name": "Stone Warden",
+  "size": "large",
+  "type": "construct",
+  "challenge": "5",
+  "armor": 17,
+  "hp": "10d10+30",
+  "speed": 20,
+  "abilities": {
+    "str": 20,
+    "dex": 8,
+    "con": 17,
+    "int": 5,
+    "wis": 10,
+    "cha": 1
+  },
+  "attacks": [
+    {
+      "name": "Slam",
+      "bonus": 7,
+      "damage": "2d10+5",
+      "type": "bludgeoning"
+    }
+  ],
+  "traits": [
+    "Rooted: cannot be pushed or knocked down."
+  ],
+  "tags": [
+    "ruin",
+    "guardian"
+  ]
+}
