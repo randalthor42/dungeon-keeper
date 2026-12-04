@@ -1,0 +1,12 @@
+{
+  "id": "Bad Monster",
+  "name": "",
+  "size": "enormous",
+  "type": "dragon",
+  "challenge": "1/3",
+  "armor": 0,
+  "hp": "3d",
+  "speed": -5,
+  "abilities": { "str": 10, "dex": 10, "con": 10, "int": 10, "wis": 10 },
+  "attacks": [{ "name": "Bite", "bonus": 99, "damage": "x", "type": "sonic" }]
+}
