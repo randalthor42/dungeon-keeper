@@ -1,0 +1,22 @@
+# dependencies (none today, keep it that way)
+node_modules/
+
+# runtime data written by the CLI / server
+runtime/
+*.tmp
+*.lock
+*.bak-*
+
+# test / coverage output
+coverage/
+.nyc_output/
+
+# build output (not used, listed so archives stay clean)
+dist/
+build/
+
+# editors and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

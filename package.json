@@ -1,0 +1,25 @@
+{
+  "name": "dungeon-keeper",
+  "version": "0.1.0",
+  "description": "Tabletop RPG campaign manager: characters, monsters, encounters, sessions and loot. Offline, no dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "engines": {
+    "node": ">=22.2"
+  },
+  "bin": {
+    "dk": "src/cli.js"
+  },
+  "scripts": {
+    "dk": "node src/cli.js",
+    "test": "node scripts/test.js all",
+    "test:domain": "node scripts/test.js domain",
+    "test:services": "node scripts/test.js services",
+    "test:api": "node scripts/test.js api",
+    "demo": "node scripts/demo.js",
+    "sample": "node scripts/make-sample.js",
+    "check:sample": "node scripts/check-sample.js",
+    "serve": "node src/cli.js serve"
+  }
+}
